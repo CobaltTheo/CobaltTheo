@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @CobaltTheo
-- 👀 I’m interested in infosec, ai, astronomy and gaming.
-- 🌱 I’m currently learning ai and cloud computing.
+- 👀 I’m interested in ai, astronomy, medicine, the environment, and gaming.
+- 🌱 I’m currently studying ai and astrophysics.
 - 💞️ I’m looking to collaborate on anything!
-- 📫 How to reach me: 
+- 📫 How to reach me: [firstname].[surname]@gmail.com
